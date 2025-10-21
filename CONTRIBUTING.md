@@ -16,7 +16,7 @@
 [Kurdi][KU],
 [Kurdî][KU],
 [Lietuvių][LT],
-[Mongolia][MN],
+[Mongolian][MN],
 [Nederlands][NL],
 [Norsk][NO],
 [Polski][PL],
@@ -120,11 +120,11 @@ Common issues you should look out for while proofing include, but not limited to
 
 #### Typographic Errors
 
-In some places, the original developers made typographic errors while writing comments. Some of these were mistakenly corrected during the initial digitisation, however the digitisation has also introduced typographic errors that were not present in the scans.
+In some places, the original developers made typographic errors while writing comments. Some of these were mistakenly corrected during the initial digitization, however the digitization has also introduced typographic errors that were not present in the scans.
 
-For example, if the digitised comments contained `SPACECRAFT`, but `SPAECRAFT` was printed in the scans, then the digitisation **MUST** be corrected to `SPAECRAFT` (missing `C`).
+For example, if the digitised comments contained `SPACECRAFT`, but `SPAECRAFT` was printed in the scans, then the digitization **MUST** be corrected to `SPAECRAFT` (missing `C`).
 
-Likewise, if a word has a typo in the digitisation but is spelt correctly in the scans then the typo **MUST** be corrected.
+Likewise, if a word has a typo in the digitization but is spelt correctly in the scans then the typo **MUST** be corrected.
 
 #### Spaces
 
